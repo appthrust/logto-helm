@@ -125,8 +125,8 @@ postgresql:
 secretExtractor:
   enabled: true
   image:
-    repository: bitnami/kubectl
-    tag: latest
+    repository: registry.k8s.io/kubectl
+    tag: v1.32.0
   serviceAccount:
     create: true
     annotations: {}
